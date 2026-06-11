@@ -1,0 +1,15 @@
+To redeem the market if after exprie 
+
+cargo run --bin poly_clean -- redeem
+
+
+
+see the money and positions 
+cargo run --bin poly_clean -- audit
+
+
+Panic cancel all orders 
+cargo run --bin poly_clean -- cancel
+
+to start trading (live mode )
+cargo run --bin poly_clean -- start

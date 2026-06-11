@@ -1,0 +1,32 @@
+[package]
+name = "poly_clean"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenv = "0.15"
+chrono = "0.4"
+hex = "0.4"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.21"
+log = "0.4"
+env_logger = "0.10"
+tokio-tungstenite = { version = "0.20", features = ["native-tls"] }
+url = "2.4"
+futures-util = "0.3"
+tungstenite = "0.20"
+ethers = { version = "2.0", features = ["default", "legacy"] }
+rand = "0.8"
+polymarket-client-sdk = "0.3.3"
+anyhow = "1.0.100"
+rust_decimal_macros = "1.39.0"
+rust_decimal = "1.39.0"
+alloy = "0.1"
+alloy-signer-local = "1.4.0"
+alloy-signer = "1.4.0"
+lazy_static = "1.5.0"
